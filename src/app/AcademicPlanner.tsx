@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { loadCatalog } from '../adapters/catalog';
 import { load, save, clear } from '../adapters/storage';
 import { addOrReplace, restore } from '../application/planner';
 import { date, type Group, type Period } from '../domain/types';
 import { CatalogBrowser } from '../features/catalog/CatalogBrowser';
 import { Schedule } from '../features/schedule/Schedule';
+import { SemesterProgramming } from '../features/semester/SemesterProgramming';
 
 function periodLabel(period: Period) {
   return period.status === 'projected' ? 'Provisional' : period.status === 'reference' ? 'Referencia' : period.status === 'pending' ? 'Pendiente' : 'Oficial';
@@ -21,6 +22,16 @@ export default function AcademicPlanner() {
   const [notice, setNotice] = useState<{ text: string; error: boolean } | null>(null);
   const [error, setError] = useState('');
   const [mobileTab, setMobileTab] = useState<'catalog' | 'schedule'>('catalog');
+  const [view, setView] = useState<'planner' | 'semester'>('planner');
+  const moduleHeading = useRef<HTMLHeadingElement>(null);
+  const focusModule = useRef(false);
+
+  useEffect(() => {
+    if (view === 'planner' && focusModule.current) {
+      moduleHeading.current?.focus();
+      focusModule.current = false;
+    }
+  }, [view]);
 
   useEffect(() => {
     loadCatalog().then(periods => {
@@ -48,6 +59,10 @@ export default function AcademicPlanner() {
   const selectedModules = new Set(selected.map(g => g.moduleId)).size;
 
   function resetFilters() { setSemester(''); setQuery(''); setNotice(null); }
+  function openModule(id: string) {
+    focusModule.current = true;
+    setModule(id); resetFilters(); setMobileTab('catalog'); setView('planner');
+  }
   function changePeriod(id: string) {
     const next = catalog.find(p => p.id === id);
     if (!next || (ids.length && !window.confirm('¿Cambiar de periodo y limpiar la selección actual?'))) return;
@@ -73,7 +88,7 @@ export default function AcademicPlanner() {
     <a className="skip-link" href="#planner-main">Ir al contenido principal</a>
     <header className="topbar"><div className="brand"><span className="brand-mark" aria-hidden="true">▦</span><div><strong>Armador</strong><span> de horarios</span></div></div><div className="top-note">Planificación académica</div></header>
     <main className="shell" id="planner-main">
-      <section className="intro"><div><h1>Arma tu horario</h1><p>Selecciona tus materias y organiza cada módulo sin cruces.</p></div><button className="primary" disabled={!ids.length} onClick={() => window.print()}><span aria-hidden="true">↓</span> Guardar PDF</button></section>
+      <section className="intro"><div><h1>{view === 'planner' ? 'Arma tu horario' : 'Consulta el semestre'}</h1><p>{view === 'planner' ? 'Selecciona tus materias y organiza cada módulo sin cruces.' : 'Revisa la oferta académica de cada mes.'}</p></div><button className="primary" disabled={!ids.length} onClick={() => window.print()}><span aria-hidden="true">↓</span> {view === 'planner' ? 'Guardar PDF' : 'Guardar mi horario (PDF)'}</button></section>
       <section className="controls" aria-label="Datos de planificación">
         <label>Periodo académico<select value={periodId} onChange={e => changePeriod(e.target.value)}>{catalog.map(p => <option key={p.id} value={p.id}>{p.name} · {periodLabel(p)}</option>)}</select></label>
         <label>Carrera<select value={careerId} onChange={e => changeCareer(e.target.value)}>{period.careers.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}</select></label>
@@ -81,8 +96,9 @@ export default function AcademicPlanner() {
       </section>
       {period.status === 'projected' && <div className="info-banner"><strong>Calendario provisional I-2027.</strong> Se conservan los días y horarios de 2026-II. Las fechas están desplazadas 26 semanas y requieren confirmación oficial.</div>}
       {period.status === 'reference' && <div className="info-banner"><strong>Referencia 2026-II.</strong> No corresponde a la oferta oficial del primer periodo de 2027.</div>}
-      {!period.modules.length ? <section className="pending"><h2>Programación pendiente</h2><p>Las materias y fechas del periodo aún no están disponibles.</p><button className="primary" onClick={() => changePeriod('2026-II')}>Explorar oferta de referencia</button></section> : <>
-        <div className="section-heading"><h2>Módulos del periodo</h2><span>{period.modules.length} módulos · selecciona uno</span></div>
+      {!!period.modules.length && <nav className="view-switch" aria-label="Planificación académica"><button aria-pressed={view === 'planner'} onClick={() => setView('planner')}>Armador de horarios</button><button aria-pressed={view === 'semester'} onClick={() => setView('semester')}>Programación semestral</button></nav>}
+      {!period.modules.length ? <section className="pending"><h2>Programación pendiente</h2><p>Las materias y fechas del periodo aún no están disponibles.</p><button className="primary" onClick={() => changePeriod('2026-II')}>Explorar oferta de referencia</button></section> : view === 'semester' ? <SemesterProgramming modules={period.modules} groups={career?.groups ?? []} selected={selected} onOpenModule={openModule}/> : <>
+        <div className="section-heading"><h2 ref={moduleHeading} tabIndex={-1}>Módulos del periodo</h2><span>{period.modules.length} módulos · selecciona uno</span></div>
         <section className="modules" aria-label="Módulos académicos">{period.modules.map(m => <button key={m.id} type="button" aria-pressed={m.id === moduleId} className={`module ${m.id === moduleId ? 'active' : ''}`} onClick={() => {setModule(m.id); resetFilters();}}><strong>{m.name}</strong><span>Inicio: {date(m.start)}</span><small>{selected.filter(g => g.moduleId === m.id).length} elegidas</small></button>)}</section>
         <div className="mobile-tabs" aria-label="Vista"><button aria-pressed={mobileTab === 'catalog'} className={mobileTab === 'catalog' ? 'active' : ''} onClick={() => setMobileTab('catalog')}>Materias</button><button aria-pressed={mobileTab === 'schedule'} className={mobileTab === 'schedule' ? 'active' : ''} onClick={() => setMobileTab('schedule')}>Mi horario ({ids.length})</button></div>
         {notice && <div role={notice.error ? 'alert' : 'status'} className={`notice ${notice.error ? 'notice-error' : ''}`}><span>{notice.text}</span><button aria-label="Cerrar aviso" onClick={() => setNotice(null)}>×</button></div>}

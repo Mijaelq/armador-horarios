@@ -30,6 +30,8 @@ Aplicación web adaptable para consultar una oferta académica estática, selecc
 | [docs/flows.md](docs/flows.md) | Flujos principales de selección, conflicto, guardado y exportación. |
 | [docs/decisions.md](docs/decisions.md) | Decisiones de diseño y asuntos pendientes de confirmar. |
 | [docs/implementation-plan.md](docs/implementation-plan.md) | Etapas sugeridas para construir el MVP sin ampliar el alcance. |
+| [docs/feature-semester-programming.md](docs/feature-semester-programming.md) | Alcance preliminar y criterios de la programación semestral por meses. |
+| [docs/design-skills-research.md](docs/design-skills-research.md) | Investigación y recomendaciones para mejorar el diseño y la accesibilidad. |
 
 ## Relación con requerimientos
 
