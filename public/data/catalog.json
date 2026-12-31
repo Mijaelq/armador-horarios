@@ -2163,59 +2163,6 @@
             ]
           },
           {
-            "id": "2027-I:089a36df1b8e628bbef6",
-            "subjectId": "electromecanica:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II",
-            "semester": "8",
-            "shift": "NOCHE",
-            "moduleId": "m3",
-            "start": "2027-03-10",
-            "end": "2027-05-28",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 2,
-                "start": 1170,
-                "end": 1305,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "MI 19:30 - 21:45 / N/A NA / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              2211,
-              2231
-            ]
-          },
-          {
-            "id": "2027-I:3fcc6294c9536c9bcf8f",
-            "subjectId": "electromecanica:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II",
-            "semester": "8",
-            "shift": "NOCHE",
-            "moduleId": "m3",
-            "start": "2027-03-12",
-            "end": "2027-05-29",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 5,
-                "start": 750,
-                "end": 885,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 2",
-            "raw": "SA 12:30 - 14:45 / N/A NA / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              2212
-            ]
-          },
-          {
             "id": "2027-I:863a3d23374d6b461366",
             "subjectId": "electromecanica:CIENCIADELOSMATERIALES",
             "code": "ELM-101",
@@ -2838,32 +2785,6 @@
             ]
           },
           {
-            "id": "2027-I:35249e419666966628e1",
-            "subjectId": "electromecanica:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II",
-            "semester": "8",
-            "shift": "NOCHE",
-            "moduleId": "m4",
-            "start": "2027-03-13",
-            "end": "2027-05-29",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 5,
-                "start": 750,
-                "end": 885,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "SA 12:30 - 14:45 / N/A N/A / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              2232
-            ]
-          },
-          {
             "id": "2027-I:ae034b3a0e1780125377",
             "subjectId": "electromecanica:DIBUJOTECNICO",
             "code": "DIB-101",
@@ -3416,122 +3337,6 @@
             ]
           },
           {
-            "id": "2027-I:80447aaead09f523b954",
-            "subjectId": "electromecanica:TALLERDEGRADOI",
-            "code": "TFG-700",
-            "name": "TALLER DE GRADO I",
-            "semester": "7",
-            "shift": "NOCHE",
-            "moduleId": "m5",
-            "start": "2027-05-05",
-            "end": "2027-05-26",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 2,
-                "start": 1140,
-                "end": 1320,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "MI 19:00 - 22:00 / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              2249
-            ]
-          },
-          {
-            "id": "2027-I:465f42db79049097a0ce",
-            "subjectId": "electromecanica:TALLERDEGRADOI",
-            "code": "TFG-700",
-            "name": "TALLER DE GRADO I",
-            "semester": "7",
-            "shift": "NOCHE",
-            "moduleId": "m5",
-            "start": "2027-05-06",
-            "end": "2027-05-27",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 3,
-                "start": 1140,
-                "end": 1320,
-                "mode": "Virtual"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 2",
-            "raw": "N/A N/A / JU 19:00 - 22:00 / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              2250
-            ]
-          },
-          {
-            "id": "2027-I:82ed82cea07217294c0c",
-            "subjectId": "electromecanica:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II",
-            "semester": "8",
-            "shift": "NOCHE",
-            "moduleId": "m5",
-            "start": "2027-03-10",
-            "end": "2027-05-28",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 2,
-                "start": 1140,
-                "end": 1320,
-                "mode": "Presencial"
-              },
-              {
-                "day": 4,
-                "start": 1140,
-                "end": 1320,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "MI - VI 19:00 - 22:00 / N/A N/A / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              2251
-            ]
-          },
-          {
-            "id": "2027-I:1b8e645deeb54c6a5453",
-            "subjectId": "electromecanica:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II",
-            "semester": "8",
-            "shift": "NOCHE",
-            "moduleId": "m5",
-            "start": "2027-03-13",
-            "end": "2027-05-29",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 5,
-                "start": 900,
-                "end": 1140,
-                "mode": "Presencial"
-              },
-              {
-                "day": 3,
-                "start": 1200,
-                "end": 1320,
-                "mode": "Virtual"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 2",
-            "raw": "SA 15:00 - 19:00 / JU 20:00 - 22:00 / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              2252
-            ]
-          },
-          {
             "id": "2027-I:f43d1c3944c0b16ce399",
             "subjectId": "electromecanica:ELECTROTECNIA",
             "code": "ELE-100",
@@ -4046,66 +3851,250 @@
             ]
           },
           {
-            "id": "2027-I:82b60fe7c9534ba5849d",
+            "id": "2027-I:5ed881fe76df6ce61821",
+            "subjectId": "electromecanica:TALLERDEGRADOII",
+            "code": "TFG-800",
+            "name": "TALLER DE GRADO II",
+            "label": "Opción 1",
+            "semester": "8",
+            "shift": "NOCHE",
+            "moduleId": "m3",
+            "start": "2027-03-10",
+            "end": "2027-05-28",
+            "sessions": [],
+            "segments": [
+              {
+                "moduleId": "m3",
+                "start": "2027-03-10",
+                "end": "2027-04-04",
+                "sessions": [
+                  {
+                    "day": 2,
+                    "start": 1170,
+                    "end": 1305,
+                    "mode": "Presencial"
+                  }
+                ]
+              },
+              {
+                "moduleId": "m4",
+                "start": "2027-04-05",
+                "end": "2027-05-02",
+                "sessions": [
+                  {
+                    "day": 2,
+                    "start": 1170,
+                    "end": 1305,
+                    "mode": "Presencial"
+                  }
+                ]
+              },
+              {
+                "moduleId": "m5",
+                "start": "2027-05-03",
+                "end": "2027-05-28",
+                "sessions": [
+                  {
+                    "day": 2,
+                    "start": 1140,
+                    "end": 1320,
+                    "mode": "Presencial"
+                  },
+                  {
+                    "day": 4,
+                    "start": 1140,
+                    "end": 1320,
+                    "mode": "Presencial"
+                  }
+                ]
+              }
+            ],
+            "datesFromModule": false,
+            "verifiable": true,
+            "interpretation": "Se vincularon las filas por turno, fecha de inicio y orden de grupo; horario de mayo distinto al de marzo y abril. Confirmar la correspondencia de grupos.",
+            "raw": "MARZO / 10/03/2027 / 28/05/2027 / MI / 19:30 - 21:45 / N/A / NA | ABRIL / 10/03/2027 / 28/05/2027 / MI / 19:30 - 21:45 / N/A / N/A | MAYO / 10/03/2027 / 28/05/2027 / MI - VI / 19:00 - 22:00 / N/A / N/A",
+            "sourceRows": [
+              2211,
+              2231,
+              2251
+            ]
+          },
+          {
+            "id": "2027-I:f8ab855b1a1b648eca55",
+            "subjectId": "electromecanica:TALLERDEGRADOII",
+            "code": "TFG-800",
+            "name": "TALLER DE GRADO II",
+            "label": "Opción 2",
+            "semester": "8",
+            "shift": "NOCHE",
+            "moduleId": "m3",
+            "start": "2027-03-12",
+            "end": "2027-05-29",
+            "sessions": [],
+            "segments": [
+              {
+                "moduleId": "m3",
+                "start": "2027-03-12",
+                "end": "2027-04-04",
+                "sessions": [
+                  {
+                    "day": 5,
+                    "start": 750,
+                    "end": 885,
+                    "mode": "Presencial"
+                  }
+                ]
+              },
+              {
+                "moduleId": "m4",
+                "start": "2027-04-05",
+                "end": "2027-05-02",
+                "sessions": [
+                  {
+                    "day": 5,
+                    "start": 750,
+                    "end": 885,
+                    "mode": "Presencial"
+                  }
+                ]
+              },
+              {
+                "moduleId": "m5",
+                "start": "2027-05-03",
+                "end": "2027-05-29",
+                "sessions": [
+                  {
+                    "day": 5,
+                    "start": 900,
+                    "end": 1140,
+                    "mode": "Presencial"
+                  },
+                  {
+                    "day": 3,
+                    "start": 1200,
+                    "end": 1320,
+                    "mode": "Virtual"
+                  }
+                ]
+              }
+            ],
+            "datesFromModule": false,
+            "verifiable": true,
+            "interpretation": "Inicio 12/03 en marzo y 13/03 en abril/mayo; la primera sesión del sábado es el 13/03. Asociación de filas por turno, orden y fechas; confirmar grupos.",
+            "raw": "MARZO / 12/03/2027 / 29/05/2027 / SA / 12:30 - 14:45 / N/A / NA | ABRIL / 13/03/2027 / 29/05/2027 / SA / 12:30 - 14:45 / N/A / N/A | MAYO / 13/03/2027 / 29/05/2027 / SA / 15:00 - 19:00 / JU / 20:00 - 22:00",
+            "sourceRows": [
+              2212,
+              2232,
+              2252
+            ]
+          },
+          {
+            "id": "2027-I:d3d57a20aee29f8c78c5",
             "subjectId": "electromecanica:TALLERDEGRADOI",
             "code": "TFG-700",
             "name": "TALLER DE GRADO I",
+            "label": "Opción 1",
             "semester": "7",
             "shift": "NOCHE",
-            "moduleId": "m6",
+            "moduleId": "m5",
             "start": "2027-05-05",
             "end": "2027-06-24",
-            "datesFromModule": false,
-            "sessions": [
+            "sessions": [],
+            "segments": [
               {
-                "day": 1,
-                "start": 1140,
-                "end": 1320,
-                "mode": "Presencial"
+                "moduleId": "m5",
+                "start": "2027-05-05",
+                "end": "2027-05-26",
+                "sessions": [
+                  {
+                    "day": 2,
+                    "start": 1140,
+                    "end": 1320,
+                    "mode": "Presencial"
+                  }
+                ]
               },
               {
-                "day": 3,
-                "start": 1140,
-                "end": 1320,
-                "mode": "Presencial"
+                "moduleId": "m6",
+                "start": "2027-05-31",
+                "end": "2027-06-24",
+                "sessions": [
+                  {
+                    "day": 1,
+                    "start": 1140,
+                    "end": 1320,
+                    "mode": "Presencial"
+                  },
+                  {
+                    "day": 3,
+                    "start": 1140,
+                    "end": 1320,
+                    "mode": "Presencial"
+                  }
+                ]
               }
             ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "MA - JU 19:00 - 22:00 / NA NA / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
+            "datesFromModule": false,
+            "verifiable": true,
+            "interpretation": "Se vinculó el grupo por inicio 05/05 y turno. Se conservan los horarios de mayo y junio; confirmar la correspondencia de grupos.",
+            "raw": "MAYO / 5/05/2027 / 26/05/2027 / MI / 19:00 - 22:00 /  /  | JUNIO / 5/05/2027 / 24/06/2027 / MA - JU / 19:00 - 22:00 / NA / NA",
             "sourceRows": [
+              2249,
               2268
             ]
           },
           {
-            "id": "2027-I:ca0c273da34d5e4ec411",
+            "id": "2027-I:faf4b202e3e72f3a1a6a",
             "subjectId": "electromecanica:TALLERDEGRADOI",
             "code": "TFG-700",
             "name": "TALLER DE GRADO I",
+            "label": "Opción 2",
             "semester": "7",
             "shift": "NOCHE",
-            "moduleId": "m6",
+            "moduleId": "m5",
             "start": "2027-05-06",
             "end": "2027-06-26",
-            "datesFromModule": false,
-            "sessions": [
+            "sessions": [],
+            "segments": [
               {
-                "day": 5,
-                "start": 900,
-                "end": 1140,
-                "mode": "Presencial"
+                "moduleId": "m5",
+                "start": "2027-05-06",
+                "end": "2027-05-27",
+                "sessions": [
+                  {
+                    "day": 3,
+                    "start": 1140,
+                    "end": 1320,
+                    "mode": "Virtual"
+                  }
+                ]
               },
               {
-                "day": 4,
-                "start": 1200,
-                "end": 1320,
-                "mode": "Virtual"
+                "moduleId": "m6",
+                "start": "2027-05-31",
+                "end": "2027-06-26",
+                "sessions": [
+                  {
+                    "day": 5,
+                    "start": 900,
+                    "end": 1140,
+                    "mode": "Presencial"
+                  },
+                  {
+                    "day": 4,
+                    "start": 1200,
+                    "end": 1320,
+                    "mode": "Virtual"
+                  }
+                ]
               }
             ],
-            "verifiable": false,
-            "label": "Opción 2",
-            "raw": "SA 15:00 - 19:00 / VI 20:00 - 22:00 / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
+            "datesFromModule": false,
+            "verifiable": true,
+            "interpretation": "Se vinculó el grupo por inicio 06/05 y turno. Se conservan los horarios de mayo y junio; confirmar la correspondencia de grupos.",
+            "raw": "MAYO / 6/05/2027 / 27/05/2027 / N/A / N/A / JU / 19:00 - 22:00 | JUNIO / 6/05/2027 / 26/06/2027 / SA / 15:00 - 19:00 / VI / 20:00 - 22:00",
             "sourceRows": [
+              2250,
               2269
             ]
           }
@@ -6006,32 +5995,6 @@
             ]
           },
           {
-            "id": "2027-I:450207e69741de516966",
-            "subjectId": "derecho:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II TRIMESTRAL",
-            "semester": "8",
-            "shift": "NOCHE",
-            "moduleId": "m3",
-            "start": "2027-03-08",
-            "end": "2027-04-01",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 0,
-                "start": 1170,
-                "end": 1320,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": true,
-            "label": "Opción 1",
-            "raw": "LU 19:30 - 22:00 / N/A N/A",
-            "sourceRows": [
-              1188
-            ]
-          },
-          {
             "id": "2027-I:940c5bd9422c1a871c31",
             "subjectId": "derecho:INTRODUCCIONALDERECHO",
             "code": "DER-101",
@@ -6564,32 +6527,6 @@
             ]
           },
           {
-            "id": "2027-I:d2edfdf6597ed93d24e8",
-            "subjectId": "derecho:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II-TRIMESTRAL",
-            "semester": "8",
-            "shift": "NOCHE",
-            "moduleId": "m4",
-            "start": "2027-04-05",
-            "end": "2027-05-02",
-            "datesFromModule": true,
-            "sessions": [
-              {
-                "day": 0,
-                "start": 1170,
-                "end": 1320,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "LU 19:30 - 22:00 / N/A N/A / Fechas del archivo: 05/04/2026 – 02/05/2027; confirmar",
-            "sourceRows": [
-              1204
-            ]
-          },
-          {
             "id": "2027-I:85e8d4170ce98da6afb7",
             "subjectId": "derecho:TEORIASDELESTADO",
             "code": "DER-102",
@@ -7084,38 +7021,6 @@
             ]
           },
           {
-            "id": "2027-I:c42c3d4e183144baadc1",
-            "subjectId": "derecho:TALLERDEGRADOI",
-            "code": "Sin código",
-            "name": "TALLER DE GRADO I BIMESTRAL",
-            "semester": "7",
-            "shift": "NOCHE",
-            "moduleId": "m5",
-            "start": "2027-05-03",
-            "end": "2027-05-30",
-            "datesFromModule": true,
-            "sessions": [
-              {
-                "day": 5,
-                "start": 840,
-                "end": 1020,
-                "mode": "Presencial"
-              },
-              {
-                "day": 1,
-                "start": 1170,
-                "end": 1320,
-                "mode": "Virtual"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "SA 14:00 - 17:00 / MA 19:30 - 22:00 / Fechas del archivo: 01/05/2027 – 6/26/26; confirmar / Código no informado",
-            "sourceRows": [
-              1218
-            ]
-          },
-          {
             "id": "2027-I:96f83ecdde0ef84dec9f",
             "subjectId": "derecho:DERECHODELADEFENSADELESTADO",
             "code": "DER-804",
@@ -7151,32 +7056,6 @@
             "raw": "MA -MI -JU 19:30 - 22:00 / N/A N/A",
             "sourceRows": [
               1220
-            ]
-          },
-          {
-            "id": "2027-I:e2c92ca1afa600054438",
-            "subjectId": "derecho:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II TRIMESTRAL",
-            "semester": "8",
-            "shift": "NOCHE",
-            "moduleId": "m5",
-            "start": "2027-05-03",
-            "end": "2027-05-30",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 0,
-                "start": 1170,
-                "end": 1320,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": true,
-            "label": "Opción 1",
-            "raw": "LU 19:30 - 22:00 / N/A N/A",
-            "sourceRows": [
-              1221
             ]
           },
           {
@@ -7636,34 +7515,126 @@
             ]
           },
           {
-            "id": "2027-I:daa7d36ca0fb98f082a3",
+            "id": "2027-I:4d698571582f520a6183",
+            "subjectId": "derecho:TALLERDEGRADOII",
+            "code": "TFG-800",
+            "name": "TALLER DE GRADO II TRIMESTRAL",
+            "label": "Opción 1",
+            "semester": "8",
+            "shift": "NOCHE",
+            "moduleId": "m3",
+            "start": "2027-03-08",
+            "end": "2027-05-30",
+            "sessions": [],
+            "segments": [
+              {
+                "moduleId": "m3",
+                "start": "2027-03-08",
+                "end": "2027-04-01",
+                "sessions": [
+                  {
+                    "day": 0,
+                    "start": 1170,
+                    "end": 1320,
+                    "mode": "Presencial"
+                  }
+                ]
+              },
+              {
+                "moduleId": "m4",
+                "start": "2027-04-05",
+                "end": "2027-05-02",
+                "sessions": [
+                  {
+                    "day": 0,
+                    "start": 1170,
+                    "end": 1320,
+                    "mode": "Presencial"
+                  }
+                ]
+              },
+              {
+                "moduleId": "m5",
+                "start": "2027-05-03",
+                "end": "2027-05-30",
+                "sessions": [
+                  {
+                    "day": 0,
+                    "start": 1170,
+                    "end": 1320,
+                    "mode": "Presencial"
+                  }
+                ]
+              }
+            ],
+            "datesFromModule": false,
+            "verifiable": true,
+            "interpretation": "El inicio de abril se interpreta como 05/04/2027 en lugar de 05/04/2026, por la secuencia trimestral del archivo.",
+            "raw": "MARZO / 08/03/2027 / 01/04/2027 / LU / 19:30 - 22:00 / N/A / N/A | ABRIL / 05/04/2026 / 02/05/2027 / LU / 19:30 - 22:00 / N/A / N/A | MAYO / 03/05/2027 / 5/30/27 / LU / 19:30 - 22:00 / N/A / N/A",
+            "sourceRows": [
+              1188,
+              1204,
+              1221
+            ]
+          },
+          {
+            "id": "2027-I:a1986b5f7ac59ce8b5a5",
             "subjectId": "derecho:TALLERDEGRADOI",
             "code": "TFG-700",
             "name": "TALLER DE GRADO I BIMESTRAL",
+            "label": "Opción 1",
             "semester": "7",
             "shift": "NOCHE",
-            "moduleId": "m6",
-            "start": "2027-05-31",
-            "end": "2027-06-27",
-            "datesFromModule": true,
-            "sessions": [
+            "moduleId": "m5",
+            "start": "2027-05-01",
+            "end": "2027-06-26",
+            "sessions": [],
+            "segments": [
               {
-                "day": 5,
-                "start": 840,
-                "end": 1020,
-                "mode": "Presencial"
+                "moduleId": "m5",
+                "start": "2027-05-01",
+                "end": "2027-05-30",
+                "sessions": [
+                  {
+                    "day": 5,
+                    "start": 840,
+                    "end": 1020,
+                    "mode": "Presencial"
+                  },
+                  {
+                    "day": 1,
+                    "start": 1170,
+                    "end": 1320,
+                    "mode": "Virtual"
+                  }
+                ]
               },
               {
-                "day": 1,
-                "start": 1170,
-                "end": 1320,
-                "mode": "Virtual"
+                "moduleId": "m6",
+                "start": "2027-05-31",
+                "end": "2027-06-26",
+                "sessions": [
+                  {
+                    "day": 5,
+                    "start": 840,
+                    "end": 1020,
+                    "mode": "Presencial"
+                  },
+                  {
+                    "day": 1,
+                    "start": 1170,
+                    "end": 1320,
+                    "mode": "Virtual"
+                  }
+                ]
               }
             ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "SA 14:00 - 17:00 / MA 19:30 - 22:00 / Fechas del archivo: 01/05/2027 – 6/26/26; confirmar",
+            "datesFromModule": false,
+            "verifiable": true,
+            "interpretation": "Se interpreta el fin 26/06/2026 como 26/06/2027 y se recupera TFG-700 de la fila de junio; inicio 01/05 conservado.",
+            "raw": "MAYO / 01/05/2027 / 6/26/26 / SA / 14:00 - 17:00 / MA / 19:30 - 22:00 | JUNIO / 01/05/2027 / 6/26/26 / SA / 14:00 - 17:00 / MA / 19:30 - 22:00",
             "sourceRows": [
+              1218,
               1235
             ]
           }
@@ -11801,32 +11772,6 @@
             ]
           },
           {
-            "id": "2027-I:bb93d5cee0971094932d",
-            "subjectId": "sistemas:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II",
-            "semester": "8",
-            "shift": "TARDE",
-            "moduleId": "m3",
-            "start": "2027-03-08",
-            "end": "2027-05-29",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 5,
-                "start": 840,
-                "end": 1050,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "SÁBADO TRIMESTRAL 14:00 - 17:30 / N/A N/A / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              3432
-            ]
-          },
-          {
             "id": "2027-I:568b37282ac41cc674fd",
             "subjectId": "sistemas:ESTRUCTURADEDATOS",
             "code": "SIS-101",
@@ -12365,33 +12310,6 @@
             ]
           },
           {
-            "id": "2027-I:96b9e61730c654dcd6fb",
-            "subjectId": "sistemas:TALLERDEGRADOII",
-            "code": "TFG-800",
-            "name": "TALLER DE GRADO II",
-            "semester": "8",
-            "shift": "TARDE",
-            "moduleId": "m4",
-            "start": "2027-03-08",
-            "end": "2027-05-29",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 5,
-                "start": 870,
-                "end": 1080,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "SÁBADO TRIMESTRAL 14:30 - 18:00 / N/A N/A / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              3448,
-              3472
-            ]
-          },
-          {
             "id": "2027-I:8e1d9fd34e142e581a07",
             "subjectId": "sistemas:ARQUITECTURAYTECNOLOGIADECOMPUTADORAS",
             "code": "ATC-100",
@@ -12892,38 +12810,6 @@
             ]
           },
           {
-            "id": "2027-I:faefe2ad8eec3d492c20",
-            "subjectId": "sistemas:TALLERDEGRADOI",
-            "code": "TFG-700",
-            "name": "TALLER DE GRADO I",
-            "semester": "7",
-            "shift": "NOCHE",
-            "moduleId": "m5",
-            "start": "2027-05-06",
-            "end": "2027-06-26",
-            "datesFromModule": false,
-            "sessions": [
-              {
-                "day": 3,
-                "start": 1170,
-                "end": 1260,
-                "mode": "Presencial"
-              },
-              {
-                "day": 5,
-                "start": 840,
-                "end": 1020,
-                "mode": "Presencial"
-              }
-            ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "JUEVES SABADO BIMESTRAL 19:30 - 21:00 14:00 - 17:00 / N/A N/A / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
-            "sourceRows": [
-              3465
-            ]
-          },
-          {
             "id": "2027-I:b47a228bef9c39046ed3",
             "subjectId": "sistemas:ELECTROTECNIA",
             "code": "ELE-100",
@@ -13348,34 +13234,126 @@
             ]
           },
           {
-            "id": "2027-I:7967d0b45135c711572d",
+            "id": "2027-I:1cccd83aece4577ca3a6",
+            "subjectId": "sistemas:TALLERDEGRADOII",
+            "code": "TFG-800",
+            "name": "TALLER DE GRADO II",
+            "label": "Opción 1",
+            "semester": "8",
+            "shift": "TARDE",
+            "moduleId": "m3",
+            "start": "2027-03-08",
+            "end": "2027-05-29",
+            "sessions": [],
+            "segments": [
+              {
+                "moduleId": "m3",
+                "start": "2027-03-08",
+                "end": "2027-04-04",
+                "sessions": [
+                  {
+                    "day": 5,
+                    "start": 840,
+                    "end": 1050,
+                    "mode": "Presencial"
+                  }
+                ]
+              },
+              {
+                "moduleId": "m4",
+                "start": "2027-04-05",
+                "end": "2027-05-02",
+                "sessions": [
+                  {
+                    "day": 5,
+                    "start": 870,
+                    "end": 1080,
+                    "mode": "Presencial"
+                  }
+                ]
+              },
+              {
+                "moduleId": "m5",
+                "start": "2027-05-03",
+                "end": "2027-05-29",
+                "sessions": [
+                  {
+                    "day": 5,
+                    "start": 870,
+                    "end": 1080,
+                    "mode": "Presencial"
+                  }
+                ]
+              }
+            ],
+            "datesFromModule": false,
+            "verifiable": true,
+            "interpretation": "Se conserva el horario de sábado 14:00–17:30 en marzo y 14:30–18:00 en abril y mayo, según cada módulo.",
+            "raw": "MARZO / 3/8/27 / 5/29/27 / SÁBADO TRIMESTRAL / 14:00 - 17:30 / N/A / N/A | ABRIL / 3/8/27 / 5/29/27 / SÁBADO TRIMESTRAL / 14:30 - 18:00 / N/A / N/A | MAYO / 3/8/27 / 5/29/27 / SÁBADO TRIMESTRAL / 14:30 - 18:00 / N/A / N/A",
+            "sourceRows": [
+              3432,
+              3448,
+              3472
+            ]
+          },
+          {
+            "id": "2027-I:9e9674bc9c1fef259e47",
             "subjectId": "sistemas:TALLERDEGRADOI",
             "code": "TFG-700",
             "name": "TALLER DE GRADO I",
+            "label": "Opción 1",
             "semester": "7",
             "shift": "NOCHE",
-            "moduleId": "m6",
-            "start": "2027-05-03",
+            "moduleId": "m5",
+            "start": "2027-05-06",
             "end": "2027-06-26",
-            "datesFromModule": false,
-            "sessions": [
+            "sessions": [],
+            "segments": [
               {
-                "day": 3,
-                "start": 1170,
-                "end": 1260,
-                "mode": "Presencial"
+                "moduleId": "m5",
+                "start": "2027-05-06",
+                "end": "2027-05-30",
+                "sessions": [
+                  {
+                    "day": 3,
+                    "start": 1170,
+                    "end": 1260,
+                    "mode": "Presencial"
+                  },
+                  {
+                    "day": 5,
+                    "start": 840,
+                    "end": 1020,
+                    "mode": "Presencial"
+                  }
+                ]
               },
               {
-                "day": 5,
-                "start": 840,
-                "end": 1020,
-                "mode": "Presencial"
+                "moduleId": "m6",
+                "start": "2027-05-31",
+                "end": "2027-06-26",
+                "sessions": [
+                  {
+                    "day": 3,
+                    "start": 1170,
+                    "end": 1260,
+                    "mode": "Presencial"
+                  },
+                  {
+                    "day": 5,
+                    "start": 840,
+                    "end": 1020,
+                    "mode": "Presencial"
+                  }
+                ]
               }
             ],
-            "verifiable": false,
-            "label": "Opción 1",
-            "raw": "JUEVES SABADO BIMESTRAL 19:30 - 21:00 14:00 - 17:00 / N/A N/A / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.",
+            "datesFromModule": false,
+            "verifiable": true,
+            "interpretation": "Mayo indica inicio 06/05 y junio 03/05. Se conserva la primera fecha de la planilla de mayo (06/05), que es la primera sesión de jueves.",
+            "raw": "MAYO / 5/6/27 / 6/26/27 / JUEVES SABADO BIMESTRAL / 19:30 - 21:00 14:00 - 17:00 / N/A / N/A | JUNIO / 5/3/27 / 6/26/27 / JUEVES SABADO BIMESTRAL / 19:30 - 21:00 14:00 - 17:00 / N/A / N/A",
             "sourceRows": [
+              3465,
               3485
             ]
           }

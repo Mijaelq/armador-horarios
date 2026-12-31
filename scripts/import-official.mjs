@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { degreeWorkshops } from './degree-workshops.mjs';
 const read = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8').replace(/^\uFEFF/, ''));
 const source = read('./data/official-2027-rows.json');
 const catalog = read('../public/data/catalog.json');
@@ -41,8 +42,10 @@ const additions=central.filter(r=>!covered(r));
 const rows=[...details,...additions];
 const issues=[];
 const careers=reference.careers.map(({id,name})=>{
+  const careerRows=rows.filter(r=>careerIds[r.career]===id);
+  const workshops=degreeWorkshops(id,careerRows,modules,parseSessions,iso,digest);
   const groups=[];const signatures=new Map();
-  for(const r of rows.filter(r=>careerIds[r.career]===id)){
+  for(const r of careerRows.filter(r=>!workshops.consumed.has(r.line))){
     const module=modules[months.indexOf(r.month)];
     if(!module) throw Error('Unknown module '+r.month);
     const s=iso(r.start),e=iso(r.end);
@@ -70,7 +73,7 @@ const careers=reference.careers.map(({id,name})=>{
     if(variants.length){g.verifiable=false;g.raw+=' / Registros de varios módulos con fechas u horarios distintos; confirmar con la universidad.';issues.push({career:name,code:g.code,lines:g.sourceRows,reason:'Registros solapados de varios módulos; no se asume una variante.'});}
   }
   const counts=new Map();for(const g of groups){if(g.label==='Opción'){const k=`${g.subjectId}:${g.moduleId}`;const count=(counts.get(k)??0)+1;counts.set(k,count);g.label=`Opción ${count}`;}}
-  return {id,name,groups};
+  return {id,name,groups:[...groups,...workshops.groups]};
 });
 const official={id:'2027-I',name:'I · 2027',status:'official',modules,careers};
 writeFileSync(new URL('../public/data/catalog.json',import.meta.url),JSON.stringify([official,reference],null,2)+'\n');
@@ -80,7 +83,8 @@ const codeDiscrepancies=careers.flatMap(c=>{
   return [...codes].filter(([k,names])=>new Set([...names].map(nameKey)).size>1).map(([code,names])=>({career:c.name,code,names:[...names]}));
 });
 const scheduleKey=g=>JSON.stringify([nameKey(g.name),norm(g.shift),[...g.sessions].sort((a,b)=>a.day-b.day||a.start-b.start||a.end-b.end||a.mode.localeCompare(b.mode))]);
-const comparison=careers.map(c=>{const previous=reference.careers.find(r=>r.id===c.id).groups;const keys=new Set(previous.map(scheduleKey));return {career:c.name,previousOptions:previous.length,officialOptions:c.groups.length,sameNameShiftAndWeeklySessions:c.groups.filter(g=>keys.has(scheduleKey(g))).length};});
-const report={codeDiscrepancies,comparison,sourceRows:source.length,centralRows:central.length,detailRows:details.length,centralAdded:additions.length,officialOptions:careers.reduce((n,c)=>n+c.groups.length,0),careers:careers.map(c=>({career:c.name,reference:reference.careers.find(r=>r.id===c.id).groups.length,official:c.groups.length,verifiable:c.groups.filter(g=>g.verifiable).length})),issues};
+const comparison=careers.map(c=>{const previous=reference.careers.find(r=>r.id===c.id).groups;const keys=new Set(previous.map(scheduleKey));return {career:c.name,previousOptions:previous.length,officialOptions:c.groups.length,sameNameShiftAndWeeklySessions:c.groups.filter(g=>!g.segments&&keys.has(scheduleKey(g))).length};});
+const interpretations=careers.flatMap(c=>c.groups.filter(g=>g.interpretation).map(g=>({career:c.name,code:g.code,label:g.label,sourceRows:g.sourceRows,note:g.interpretation,segments:g.segments})));
+const report={interpretations,codeDiscrepancies,comparison,sourceRows:source.length,centralRows:central.length,detailRows:details.length,centralAdded:additions.length,officialOptions:careers.reduce((n,c)=>n+c.groups.length,0),careers:careers.map(c=>({career:c.name,reference:reference.careers.find(r=>r.id===c.id).groups.length,official:c.groups.length,verifiable:c.groups.filter(g=>g.verifiable).length})),issues};
 writeFileSync(new URL('../docs/official-import-report.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({officialOptions:report.officialOptions,verifiable:report.careers.reduce((n,c)=>n+c.verifiable,0),codeDiscrepancies:codeDiscrepancies.length},null,2));

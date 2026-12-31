@@ -136,3 +136,8 @@ footer { margin: 32px 0 0; border-top: 1px solid var(--line); padding-top: 14px;
   .print-only .event { padding: 5px; font-size: 10px; break-inside: avoid; background: #f4f4f4; print-color-adjust: exact; }
   .print-only .event small { font-size: 8px; }
 }
+.schedule-segment + .schedule-segment { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+.segment-title { margin-bottom: 3px; }
+.interpretation { margin-top: 8px; color: #72500c; }
+.interpretation summary { cursor: pointer; min-height: 44px; padding: 10px 0; font-weight: 650; }
+.interpretation p { margin-top: 4px; }

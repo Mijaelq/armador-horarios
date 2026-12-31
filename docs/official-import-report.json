@@ -1,4 +1,414 @@
 {
+  "interpretations": [
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-800",
+      "label": "Opción 1",
+      "sourceRows": [
+        2211,
+        2231,
+        2251
+      ],
+      "note": "Se vincularon las filas por turno, fecha de inicio y orden de grupo; horario de mayo distinto al de marzo y abril. Confirmar la correspondencia de grupos.",
+      "segments": [
+        {
+          "moduleId": "m3",
+          "start": "2027-03-10",
+          "end": "2027-04-04",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 1170,
+              "end": 1305,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m4",
+          "start": "2027-04-05",
+          "end": "2027-05-02",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 1170,
+              "end": 1305,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m5",
+          "start": "2027-05-03",
+          "end": "2027-05-28",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 1140,
+              "end": 1320,
+              "mode": "Presencial"
+            },
+            {
+              "day": 4,
+              "start": 1140,
+              "end": 1320,
+              "mode": "Presencial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-800",
+      "label": "Opción 2",
+      "sourceRows": [
+        2212,
+        2232,
+        2252
+      ],
+      "note": "Inicio 12/03 en marzo y 13/03 en abril/mayo; la primera sesión del sábado es el 13/03. Asociación de filas por turno, orden y fechas; confirmar grupos.",
+      "segments": [
+        {
+          "moduleId": "m3",
+          "start": "2027-03-12",
+          "end": "2027-04-04",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 750,
+              "end": 885,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m4",
+          "start": "2027-04-05",
+          "end": "2027-05-02",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 750,
+              "end": 885,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m5",
+          "start": "2027-05-03",
+          "end": "2027-05-29",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 900,
+              "end": 1140,
+              "mode": "Presencial"
+            },
+            {
+              "day": 3,
+              "start": 1200,
+              "end": 1320,
+              "mode": "Virtual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-700",
+      "label": "Opción 1",
+      "sourceRows": [
+        2249,
+        2268
+      ],
+      "note": "Se vinculó el grupo por inicio 05/05 y turno. Se conservan los horarios de mayo y junio; confirmar la correspondencia de grupos.",
+      "segments": [
+        {
+          "moduleId": "m5",
+          "start": "2027-05-05",
+          "end": "2027-05-26",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 1140,
+              "end": 1320,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m6",
+          "start": "2027-05-31",
+          "end": "2027-06-24",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 1140,
+              "end": 1320,
+              "mode": "Presencial"
+            },
+            {
+              "day": 3,
+              "start": 1140,
+              "end": 1320,
+              "mode": "Presencial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-700",
+      "label": "Opción 2",
+      "sourceRows": [
+        2250,
+        2269
+      ],
+      "note": "Se vinculó el grupo por inicio 06/05 y turno. Se conservan los horarios de mayo y junio; confirmar la correspondencia de grupos.",
+      "segments": [
+        {
+          "moduleId": "m5",
+          "start": "2027-05-06",
+          "end": "2027-05-27",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 1140,
+              "end": 1320,
+              "mode": "Virtual"
+            }
+          ]
+        },
+        {
+          "moduleId": "m6",
+          "start": "2027-05-31",
+          "end": "2027-06-26",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 900,
+              "end": 1140,
+              "mode": "Presencial"
+            },
+            {
+              "day": 4,
+              "start": 1200,
+              "end": 1320,
+              "mode": "Virtual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "career": "Derecho",
+      "code": "TFG-800",
+      "label": "Opción 1",
+      "sourceRows": [
+        1188,
+        1204,
+        1221
+      ],
+      "note": "El inicio de abril se interpreta como 05/04/2027 en lugar de 05/04/2026, por la secuencia trimestral del archivo.",
+      "segments": [
+        {
+          "moduleId": "m3",
+          "start": "2027-03-08",
+          "end": "2027-04-01",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 1170,
+              "end": 1320,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m4",
+          "start": "2027-04-05",
+          "end": "2027-05-02",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 1170,
+              "end": 1320,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m5",
+          "start": "2027-05-03",
+          "end": "2027-05-30",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 1170,
+              "end": 1320,
+              "mode": "Presencial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "career": "Derecho",
+      "code": "TFG-700",
+      "label": "Opción 1",
+      "sourceRows": [
+        1218,
+        1235
+      ],
+      "note": "Se interpreta el fin 26/06/2026 como 26/06/2027 y se recupera TFG-700 de la fila de junio; inicio 01/05 conservado.",
+      "segments": [
+        {
+          "moduleId": "m5",
+          "start": "2027-05-01",
+          "end": "2027-05-30",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 840,
+              "end": 1020,
+              "mode": "Presencial"
+            },
+            {
+              "day": 1,
+              "start": 1170,
+              "end": 1320,
+              "mode": "Virtual"
+            }
+          ]
+        },
+        {
+          "moduleId": "m6",
+          "start": "2027-05-31",
+          "end": "2027-06-26",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 840,
+              "end": 1020,
+              "mode": "Presencial"
+            },
+            {
+              "day": 1,
+              "start": 1170,
+              "end": 1320,
+              "mode": "Virtual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "career": "Ingeniería en Sistemas",
+      "code": "TFG-800",
+      "label": "Opción 1",
+      "sourceRows": [
+        3432,
+        3448,
+        3472
+      ],
+      "note": "Se conserva el horario de sábado 14:00–17:30 en marzo y 14:30–18:00 en abril y mayo, según cada módulo.",
+      "segments": [
+        {
+          "moduleId": "m3",
+          "start": "2027-03-08",
+          "end": "2027-04-04",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 840,
+              "end": 1050,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m4",
+          "start": "2027-04-05",
+          "end": "2027-05-02",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 870,
+              "end": 1080,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m5",
+          "start": "2027-05-03",
+          "end": "2027-05-29",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 870,
+              "end": 1080,
+              "mode": "Presencial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "career": "Ingeniería en Sistemas",
+      "code": "TFG-700",
+      "label": "Opción 1",
+      "sourceRows": [
+        3465,
+        3485
+      ],
+      "note": "Mayo indica inicio 06/05 y junio 03/05. Se conserva la primera fecha de la planilla de mayo (06/05), que es la primera sesión de jueves.",
+      "segments": [
+        {
+          "moduleId": "m5",
+          "start": "2027-05-06",
+          "end": "2027-05-30",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 1170,
+              "end": 1260,
+              "mode": "Presencial"
+            },
+            {
+              "day": 5,
+              "start": 840,
+              "end": 1020,
+              "mode": "Presencial"
+            }
+          ]
+        },
+        {
+          "moduleId": "m6",
+          "start": "2027-05-31",
+          "end": "2027-06-26",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 1170,
+              "end": 1260,
+              "mode": "Presencial"
+            },
+            {
+              "day": 5,
+              "start": 840,
+              "end": 1020,
+              "mode": "Presencial"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "codeDiscrepancies": [
     {
       "career": "Derecho",
@@ -62,14 +472,14 @@
     {
       "career": "Ingeniería Electromecánica",
       "previousOptions": 112,
-      "officialOptions": 108,
-      "sameNameShiftAndWeeklySessions": 63
+      "officialOptions": 103,
+      "sameNameShiftAndWeeklySessions": 61
     },
     {
       "career": "Derecho",
       "previousOptions": 80,
-      "officialOptions": 90,
-      "sameNameShiftAndWeeklySessions": 14
+      "officialOptions": 87,
+      "sameNameShiftAndWeeklySessions": 11
     },
     {
       "career": "Arquitectura",
@@ -80,7 +490,7 @@
     {
       "career": "Ingeniería en Sistemas",
       "previousOptions": 80,
-      "officialOptions": 84,
+      "officialOptions": 82,
       "sameNameShiftAndWeeklySessions": 27
     },
     {
@@ -142,18 +552,18 @@
   "centralRows": 91,
   "detailRows": 549,
   "centralAdded": 0,
-  "officialOptions": 541,
+  "officialOptions": 531,
   "careers": [
     {
       "career": "Ingeniería Electromecánica",
       "reference": 112,
-      "official": 108,
-      "verifiable": 99
+      "official": 103,
+      "verifiable": 103
     },
     {
       "career": "Derecho",
       "reference": 80,
-      "official": 90,
+      "official": 87,
       "verifiable": 86
     },
     {
@@ -165,8 +575,8 @@
     {
       "career": "Ingeniería en Sistemas",
       "reference": 80,
-      "official": 84,
-      "verifiable": 79
+      "official": 82,
+      "verifiable": 81
     },
     {
       "career": "Ingeniería en Telecomunicaciones",
@@ -225,79 +635,6 @@
   ],
   "issues": [
     {
-      "career": "Ingeniería Electromecánica",
-      "code": "TFG-800",
-      "lines": [
-        2211,
-        2231
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería Electromecánica",
-      "code": "TFG-800",
-      "lines": [
-        2212
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería Electromecánica",
-      "code": "TFG-800",
-      "lines": [
-        2232
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería Electromecánica",
-      "code": "TFG-700",
-      "lines": [
-        2249
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería Electromecánica",
-      "code": "TFG-700",
-      "lines": [
-        2250
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería Electromecánica",
-      "code": "TFG-800",
-      "lines": [
-        2251
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería Electromecánica",
-      "code": "TFG-800",
-      "lines": [
-        2252
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería Electromecánica",
-      "code": "TFG-700",
-      "lines": [
-        2268
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería Electromecánica",
-      "code": "TFG-700",
-      "lines": [
-        2269
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
       "career": "Derecho",
       "code": "DER-704",
       "month": "ENERO",
@@ -307,33 +644,6 @@
       "reason": "Horario sin frecuencia verificable"
     },
     {
-      "career": "Derecho",
-      "code": "TFG-800",
-      "month": "ABRIL",
-      "lines": [
-        1204
-      ],
-      "reason": "Fechas del archivo: 05/04/2026 – 02/05/2027; confirmar"
-    },
-    {
-      "career": "Derecho",
-      "code": "Sin código",
-      "month": "MAYO",
-      "lines": [
-        1218
-      ],
-      "reason": "Fechas del archivo: 01/05/2027 – 6/26/26; confirmar; Código no informado"
-    },
-    {
-      "career": "Derecho",
-      "code": "TFG-700",
-      "month": "JUNIO",
-      "lines": [
-        1235
-      ],
-      "reason": "Fechas del archivo: 01/05/2027 – 6/26/26; confirmar"
-    },
-    {
       "career": "Ingeniería en Sistemas",
       "code": "PRA-800",
       "month": "FEBRERO",
@@ -341,39 +651,6 @@
         3417
       ],
       "reason": "Horario sin frecuencia verificable"
-    },
-    {
-      "career": "Ingeniería en Sistemas",
-      "code": "TFG-800",
-      "lines": [
-        3432
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería en Sistemas",
-      "code": "TFG-800",
-      "lines": [
-        3448,
-        3472
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería en Sistemas",
-      "code": "TFG-700",
-      "lines": [
-        3465
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
-    },
-    {
-      "career": "Ingeniería en Sistemas",
-      "code": "TFG-700",
-      "lines": [
-        3485
-      ],
-      "reason": "Registros solapados de varios módulos; no se asume una variante."
     },
     {
       "career": "Ingeniería Ambiental",

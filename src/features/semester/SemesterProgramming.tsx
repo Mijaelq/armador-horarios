@@ -33,8 +33,8 @@ export function SemesterProgramming({ modules, groups, selected, onOpenModule }:
             </div>
             {options.length ? <details className="semester-details"><summary>{options.length} {onlySelected ? (options.length === 1 ? 'materia seleccionada' : 'materias seleccionadas') : (options.length === 1 ? 'opción de materia' : 'opciones de materia')} en este mes</summary>
               <ul className="semester-options">{options.map(group => <li key={group.id}>
-                <div><strong>{group.name}</strong><small>{group.code} · {group.label} · {group.shift}{group.semester ? ` · ${group.semester}° semestre` : ''}</small><GroupTimes group={group} className="semester-times"/></div>
-                <div className="semester-option-date"><span>{date(group.start)} – {date(group.end)}</span>{group.datesFromModule && <small>Fechas del módulo; por confirmar</small>}</div>
+                <div><strong>{group.name}</strong><small>{group.code} · {group.label} · {group.shift}{group.semester ? ` · ${group.semester}° semestre` : ''}</small><GroupTimes group={group} className="semester-times" moduleId={module.id}/></div>
+                <div className="semester-option-date"><span>{group.segments ? "Vigencia total: " : ""}{date(group.start)} – {date(group.end)}</span>{group.datesFromModule && <small>Fechas del módulo; por confirmar</small>}</div>
               </li>)}</ul>
             </details> : <p className="semester-empty">{onlySelected ? 'Sin materias seleccionadas en este mes.' : 'Sin opciones de materia con fechas en este mes.'}</p>}
           </article>)}
