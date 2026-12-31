@@ -41,12 +41,20 @@ input:not([type=checkbox]), select { width: 100%; min-width: 0; min-height: 44px
 .section-heading { display: flex; gap: 8px 16px; align-items: baseline; justify-content: space-between; flex-wrap: wrap; margin-bottom: 12px; }
 .section-heading span { color: var(--muted); font-size: .84rem; }
 .modules { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin-bottom: 24px; }
-.module { display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 4px; padding: 12px; border: 1px solid var(--line); background: white; color: var(--ink); min-width: 0; }
-.module strong { font-size: .89rem; line-height: 1.3; }
+/* One shared palette for the module selector and the monthly calendar. */
+[data-module] { --module-ink: var(--accent); --module-bg: var(--accent-soft); }
+[data-module="m1"] { --module-ink: #24578d; --module-bg: #e9f1fb; }
+[data-module="m2"] { --module-ink: #32623b; --module-bg: #e9f3e7; }
+[data-module="m3"] { --module-ink: #8b5408; --module-bg: #fff1d8; }
+[data-module="m4"] { --module-ink: #694391; --module-bg: #f1eafb; }
+[data-module="m5"] { --module-ink: #146a70; --module-bg: #e2f4f3; }
+[data-module="m6"] { --module-ink: #963c58; --module-bg: #fbe9ef; }
+.module { display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 4px; padding: 12px; border: 1px solid var(--line); border-top: 4px solid var(--module-ink); background: var(--module-bg); color: var(--ink); min-width: 0; }
+.module strong { color: var(--module-ink); font-size: .89rem; line-height: 1.3; }
 .module span { font-size: .76rem; font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; }
 .module small { color: var(--muted); font-size: .72rem; margin-top: 3px; }
-.module.active { background: var(--accent-soft); border-color: var(--accent); box-shadow: inset 0 -3px var(--accent); }
-.module.active strong { color: var(--accent); }
+.module.active { border-color: var(--module-ink); box-shadow: inset 0 0 0 2px var(--module-ink); }
+.module.active small { color: var(--module-ink); font-weight: 750; }
 .mobile-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 0 0 12px; border: 1px solid var(--line); padding: 4px; background: white; border-radius: 6px; }
 .mobile-tabs button { color: var(--muted); background: transparent; }
 .mobile-tabs .active { color: white; background: var(--accent); }

@@ -7,9 +7,9 @@
 .semester-month { display: grid; grid-template-columns: minmax(0,1fr); gap: 12px; padding: 22px 0; border-bottom: 1px solid var(--line); }
 .semester-month h3 { color: var(--accent); text-transform: capitalize; font-size: 1.2rem; }
 .semester-module-list { display: grid; gap: 10px; min-width: 0; }
-.semester-module { background: white; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-.semester-module-heading { display: flex; justify-content: space-between; gap: 8px; padding: 14px 16px; align-items: start; }
-.semester-module-heading h4 { font-size: .98rem; font-weight: 650; }
+.semester-module { background: white; border: 1px solid var(--line); border-left: 4px solid var(--module-ink); border-radius: 6px; overflow: hidden; }
+.semester-module-heading { background: var(--module-bg); display: flex; justify-content: space-between; gap: 8px; padding: 14px 16px; align-items: start; }
+.semester-module-heading h4 { color: var(--module-ink); font-size: .98rem; font-weight: 650; }
 .semester-module-heading p { font-size: .85rem; color: var(--muted); margin-top: 2px; }
 .semester-dates { display: block; color: var(--muted); font-size: .78rem; margin-top: 5px; }
 .semester-details { border-top: 1px solid var(--line); }

@@ -24,7 +24,7 @@ export function SemesterProgramming({ modules, groups, selected, onOpenModule }:
         <h3 id={`month-${month.id}`}>{month.label}</h3>
         <div className="semester-module-list">
           {!month.modules.length && <p className="semester-empty">Sin módulos programados.</p>}
-          {month.modules.map(({module, groups: options}) => <article className="semester-module" key={module.id}>
+          {month.modules.map(({module, groups: options}) => <article className="semester-module" data-module={module.id} key={module.id}>
             <div className="semester-module-heading">
               <div><h4>{module.name}</h4><p>{date(module.start)} – {date(module.end)}</p>
                 <span className="semester-dates">{module.end < month.start ? 'Materias de larga duración del módulo' : module.start > month.end ? 'Materias que comienzan antes del módulo' : module.start < month.start ? 'Continúa del mes anterior' : 'Inicia este mes'}{module.start <= month.end && module.end > month.end ? ' · continúa el siguiente mes' : ''}</span>
