@@ -22,7 +22,7 @@ export function Schedule({ groups, module }: { groups: Group[]; module: Module }
               <strong>{time(s.start)}–{time(s.end)}</strong><span>{s.g.name}</span>
               <small>{s.mode} · {s.g.code} · {s.g.label}</small>
               <small>{date(s.from)} – {date(s.to)}</small>
-              {s.g.interpretation && <small>Interpretación del Excel</small>}
+              {s.g.interpretation && <small>Horario sujeto a confirmación</small>}
             </article>) : <span className="free">Libre</span>}
           </div>
         </section>;

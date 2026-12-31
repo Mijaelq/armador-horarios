@@ -18,6 +18,6 @@ export function GroupTimes({ group, className = 'class-times', moduleId }: { gro
         )}
       </div>;
     })}
-    {group.interpretation && <details className="interpretation"><summary>Horario interpretado del Excel · por confirmar</summary><p>{group.interpretation}</p></details>}
+    {group.interpretation && <p className="subtle confirmation-note">Horario sujeto a confirmación</p>}
   </div>;
 }
