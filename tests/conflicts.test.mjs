@@ -32,3 +32,12 @@ test('weekly overlap outside the shared dates does not cause a conflict',()=>{
   assert.equal(findConflict(a,[b]),null);
   assert.equal(occursOnDay('2027-01-31','2027-01-31',0),false);
 });
+
+test('malformed or overlapping schedule segments are rejected',()=>{
+  const base=group('a',[session(0,540,720)]);
+  const part={moduleId:'m1',start:base.start,end:base.end,sessions:base.sessions};
+  assert.equal(validGroup({...base,segments:[]}),false);
+  assert.equal(validGroup({...base,segments:[part,part]}),false);
+  assert.equal(validGroup({...base,segments:[{...part,end:'2027-02-08'}]}),false);
+  assert.equal(validGroup({...base,segments:[{...part,sessions:[]}]}),false);
+});

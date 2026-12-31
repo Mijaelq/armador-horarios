@@ -1,7 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { programmingByMonth, groupInModule } from '../src/domain/semester.ts';
+import {registerHooks} from 'node:module';
+registerHooks({resolve(specifier,context,nextResolve){ return nextResolve(specifier==='./types' ? './types.ts' : specifier,context); }});
+const { programmingByMonth, groupInModule } = await import('../src/domain/semester.ts');
+const {validGroup,findConflict}=await import('../src/domain/conflicts.ts');
 
 const read = relative => JSON.parse(readFileSync(new URL(relative,import.meta.url),'utf8'));
 const catalog = read('../public/data/catalog.json');
@@ -20,8 +23,8 @@ test('official modules preserve the source calendar', () => {
 });
 
 test('all detail rows reconcile, without fabricated options or duplicate ids', () => {
-  assert.equal(groups.length,541);
-  assert.equal(groups.filter(g=>g.verifiable).length,522);
+  assert.equal(groups.length,531);
+  assert.equal(groups.filter(g=>g.verifiable).length,528);
   assert.equal(new Set(groups.map(g=>g.id)).size,groups.length);
   assert.equal(report.centralAdded,0);
   assert.equal(official.careers.filter(c=>c.groups.length===0).length,2);
@@ -29,8 +32,8 @@ test('all detail rows reconcile, without fabricated options or duplicate ids', (
     source.filter(r=>r.section>=1140).map(r=>r.line).sort((a,b)=>a-b));
   for(const g of groups.filter(g=>g.verifiable)){
     assert.equal(g.datesFromModule,false);
-    assert.ok(g.sessions.length);
-    assert.ok(g.sessions.every(s=>s.day>=0&&s.day<=6&&s.start>=0&&s.end<=1440&&s.start<s.end));
+    assert.ok(validGroup(g));
+    assert.ok((g.segments ?? [g]).every(p=>p.sessions.every(s=>s.day>=0&&s.day<=6&&s.start>=0&&s.end<=1440&&s.start<s.end)));
   }
 });
 
@@ -55,4 +58,38 @@ test('identical subject names with different official codes cannot be selected t
   const options=law.groups.filter(g=>g.name==='DERECHO LABORAL');
   assert.ok(new Set(options.map(g=>g.code)).size>1);
   assert.equal(new Set(options.map(g=>g.subjectId)).size,1);
+});
+
+test('the interpreted workshops account for all source rows and expose assumptions',()=>{
+  const workshops=groups.filter(g=>g.segments);
+  assert.equal(workshops.length,8);
+  assert.equal(workshops.flatMap(g=>g.sourceRows).length,20);
+  assert.ok(workshops.every(g=>g.interpretation&&validGroup(g)));
+  assert.deepEqual(groups.filter(g=>!validGroup(g)).map(g=>g.code).sort(),['DER-704','PRA-800','PRA-800']);
+  const law=official.careers.find(c=>c.id==='derecho');
+  const degree1=law.groups.find(g=>g.code==='TFG-700'&&g.segments);
+  assert.equal(degree1.end,'2027-06-26');
+  assert.deepEqual(degree1.sourceRows,[1218,1235]);
+  const degree2=law.groups.find(g=>g.code==='TFG-800'&&g.segments);
+  assert.equal(degree2.segments[1].start,'2027-04-05');
+});
+
+test('systems workshop is one choice with distinct schedules in three modules',()=>{
+  const career=official.careers.find(c=>c.id==='sistemas');
+  const options=career.groups.filter(g=>g.code==='TFG-800');
+  assert.equal(options.length,1);
+  const group=options[0];
+  assert.deepEqual(group.segments.map(s=>[s.moduleId,s.sessions[0].start,s.sessions[0].end]),[
+    ['m3',840,1050],['m4',870,1080],['m5',870,1080]
+  ]);
+  assert.ok(official.modules.slice(2,5).every(m=>groupInModule(group,m)));
+  assert.ok(!groupInModule(group,official.modules[5]));
+  const months=programmingByMonth(official.modules,[group]);
+  for(const id of ['m3','m4','m5'])assert.ok(months.some(m=>m.modules.some(x=>x.module.id===id&&x.groups.some(g=>g.id===group.id))));
+  const candidate=(id,start,end,from,to)=>({id,name:id,verifiable:true,start:from,end:to,sessions:[{day:5,start,end,mode:'Presencial'}]});
+  assert.match(findConflict(group,[candidate('March',840,870,'2027-03-08','2027-04-04')]),/Cruce/);
+  assert.equal(findConflict(group,[candidate('April',840,870,'2027-04-05','2027-05-02')]),null);
+  assert.equal(findConflict(group,[candidate('March',1050,1080,'2027-03-08','2027-04-04')]),null);
+  assert.match(findConflict(group,[candidate('April',1050,1080,'2027-04-05','2027-05-02')]),/Cruce/);
+  assert.match(findConflict(candidate('April',1050,1080,'2027-04-05','2027-05-02'),[group]),/Cruce/);
 });

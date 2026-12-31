@@ -105,3 +105,9 @@ La acción “Limpiar planificación” elimina la clave. No guardar horarios ca
 * Incluir fecha de actualización y periodo de vigencia.
 * Validar el JSON antes de publicarlo y no tratar el contenido de texto libre como intervalo computable.
 
+
+### Horarios que cambian por módulo
+
+Una opción de grupo puede incluir `segments?: ScheduleSegment[]`. Cada tramo contiene `moduleId`, `start`, `end` y `sessions`; los tramos deben estar ordenados, no solaparse y ubicarse dentro de la vigencia global del grupo. Los grupos sin tramos conservan las sesiones y fechas originales. `scheduleSegments(group)` normaliza ambos casos para la validación, los cruces, el calendario y la impresión.
+
+La selección conserva un único ID y un único subjectId por opción. Se agrega la opción completa, comprobando los intervalos y días de todos sus tramos contra la selección existente; cambiar o quitar el grupo afecta todos sus tramos. La propiedad `interpretation` identifica decisiones de conciliación derivadas del Excel que aún requieren confirmación institucional.

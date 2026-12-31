@@ -28,6 +28,7 @@ export function projectFirstPeriod(period: Period): Period {
         id: `2027-I:${group.id}`,
         start: shiftDate(group.start),
         end: shiftDate(group.end),
+        ...(group.segments ? { segments: group.segments.map(s => ({ ...s, start: shiftDate(s.start), end: shiftDate(s.end) })) } : {}),
       })),
     })),
   };

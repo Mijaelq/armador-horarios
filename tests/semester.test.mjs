@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { programmingByMonth } from '../src/domain/semester.ts';
+import {registerHooks} from 'node:module';
+registerHooks({resolve(specifier,context,nextResolve){ return nextResolve(specifier==='./types' ? './types.ts' : specifier,context); }});
+const { programmingByMonth } = await import('../src/domain/semester.ts');
 import { projectFirstPeriod } from '../src/domain/project-period.ts';
 
 const mod = (id, start, end) => ({id, name: id, start, end});
