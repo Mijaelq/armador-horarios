@@ -14,6 +14,10 @@ const validDate = (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value) && Number
 const validRange = (start: string, end: string) => validDate(start) && validDate(end) && start <= end;
 const overlaps = (a: string, b: string, start: string, end: string) => a <= end && b >= start;
 
+export function groupInModule(group: Group, module: Module): boolean {
+  return group.moduleId === module.id || (validRange(group.start, group.end) && overlaps(group.start, group.end, module.start, module.end));
+}
+
 // Calendar months come from the dates in the catalog, never a fixed 2027 calendar.
 export function programmingByMonth(modules: Module[], groups: Group[]): MonthProgramming[] {
   const valid = modules.filter(m => validRange(m.start, m.end)).sort((a, b) => a.start.localeCompare(b.start));
@@ -29,7 +33,7 @@ export function programmingByMonth(modules: Module[], groups: Group[]): MonthPro
     const end = iso(new Date(next.getTime() - 86400000));
     result.push({
       id: start.slice(0, 7), label: monthLabel.format(cursor), start, end,
-      modules: valid.filter(m => overlaps(m.start, m.end, start, end)).map(module => ({
+      modules: valid.filter(m => overlaps(m.start, m.end, start, end) || groups.some(g => g.moduleId === m.id && validRange(g.start, g.end) && overlaps(g.start, g.end, start, end))).map(module => ({
         module,
         groups: groups.filter(g => g.moduleId === module.id && validRange(g.start, g.end) && overlaps(g.start, g.end, start, end))
           .sort((a, b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name, 'es') || a.label.localeCompare(b.label, 'es')),

@@ -11,7 +11,7 @@ npm run dev
 
 Abrir la URL que muestra Vite. Para preparar la publicación estática: `npm run build`; el resultado queda en `dist/`.
 
-La programación I-2027 utiliza una proyección provisional del catálogo II-2026, con las mismas materias y horarios y las fechas desplazadas 26 semanas. La fecha institucional definitiva se debe confirmar y cargar como oferta oficial. Para actualizarla, consultar [docs/catalog-update.md](docs/catalog-update.md).
+La programación I-2027 utiliza la oferta oficial entregada por el cliente. Consultar [la comparación y auditoría del catálogo](docs/catalog-update.md) para las incidencias pendientes de revisión y los criterios de importación.
 
 Paquete inicial de diseño de software para el MVP del armador de horarios académicos.
 

@@ -6,6 +6,7 @@ import { date, type Group, type Period } from '../domain/types';
 import { CatalogBrowser } from '../features/catalog/CatalogBrowser';
 import { Schedule } from '../features/schedule/Schedule';
 import { SemesterProgramming } from '../features/semester/SemesterProgramming';
+import { groupInModule } from '../domain/semester';
 
 function periodLabel(period: Period) {
   return period.status === 'projected' ? 'Provisional' : period.status === 'reference' ? 'Referencia' : period.status === 'pending' ? 'Pendiente' : 'Oficial';
@@ -51,12 +52,12 @@ export default function AcademicPlanner() {
   const career = period?.careers.find(c => c.id === careerId);
   const module = period?.modules.find(m => m.id === moduleId);
   const selected = (career?.groups ?? []).filter(g => ids.includes(g.id));
-  const available = (career?.groups ?? []).filter(g => g.moduleId === moduleId);
+  const available = module ? (career?.groups ?? []).filter(g => groupInModule(g, module)) : [];
   const semesters = [...new Set(available.map(g => g.semester))].filter(Boolean).sort((a,b) => Number(a)-Number(b));
   const normalize = (value: string) => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
   const visible = available.filter(g => (!semester || g.semester === semester) && normalize(`${g.name} ${g.code} ${g.shift}`).includes(normalize(query)));
-  const selectedInModule = selected.filter(g => g.moduleId === moduleId);
-  const selectedModules = new Set(selected.map(g => g.moduleId)).size;
+  const selectedInModule = module ? selected.filter(g => groupInModule(g, module)) : [];
+  const selectedModules = period?.modules.filter(m => selected.some(g => groupInModule(g,m))).length ?? 0;
 
   function resetFilters() { setSemester(''); setQuery(''); setNotice(null); }
   function openModule(id: string) {
@@ -86,20 +87,22 @@ export default function AcademicPlanner() {
 
   return <>
     <a className="skip-link" href="#planner-main">Ir al contenido principal</a>
-    <header className="topbar"><div className="brand"><span className="brand-mark" aria-hidden="true">▦</span><div><strong>Armador</strong><span> de horarios</span></div></div><div className="top-note">Planificación académica</div></header>
+    <header className="topbar"><div className="brand">Horarios académicos</div><div className="top-note">Planificación personal</div></header>
     <main className="shell" id="planner-main">
-      <section className="intro"><div><h1>{view === 'planner' ? 'Arma tu horario' : 'Consulta el semestre'}</h1><p>{view === 'planner' ? 'Selecciona tus materias y organiza cada módulo sin cruces.' : 'Revisa la oferta académica de cada mes.'}</p></div><button className="primary" disabled={!ids.length} onClick={() => window.print()}><span aria-hidden="true">↓</span> {view === 'planner' ? 'Guardar PDF' : 'Guardar mi horario (PDF)'}</button></section>
+      <section className="intro"><div><h1>{view === 'planner' ? 'Arma tu horario' : 'Programación semestral'}</h1><p>{view === 'planner' ? 'Elige tus materias por módulo y comprueba los cruces.' : 'Consulta las materias y fechas de cada mes.'}</p></div><button className="primary" disabled={!ids.length} onClick={() => window.print()}>{view === 'planner' ? 'Guardar PDF' : 'Guardar mi horario (PDF)'}</button></section>
+      {!!period.modules.length && <nav className="view-switch" aria-label="Planificación académica"><button aria-pressed={view === 'planner'} onClick={() => setView('planner')}>Armador de horarios</button><button aria-pressed={view === 'semester'} onClick={() => setView('semester')}>Programación semestral</button></nav>}
       <section className="controls" aria-label="Datos de planificación">
         <label>Periodo académico<select value={periodId} onChange={e => changePeriod(e.target.value)}>{catalog.map(p => <option key={p.id} value={p.id}>{p.name} · {periodLabel(p)}</option>)}</select></label>
         <label>Carrera<select value={careerId} onChange={e => changeCareer(e.target.value)}>{period.careers.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}</select></label>
-        <div className="count" aria-live="polite"><strong>{selected.length}</strong><span>materias elegidas<br/><small>{selectedModules} módulos</small></span></div>
+        <div className="count" aria-live="polite"><strong>{selected.length}</strong><span>{selected.length === 1 ? "materia elegida" : "materias elegidas"}<br/><small>{selectedModules} {selectedModules === 1 ? "módulo" : "módulos"}</small></span></div>
       </section>
       {period.status === 'projected' && <div className="info-banner"><strong>Calendario provisional I-2027.</strong> Se conservan los días y horarios de 2026-II. Las fechas están desplazadas 26 semanas y requieren confirmación oficial.</div>}
       {period.status === 'reference' && <div className="info-banner"><strong>Referencia 2026-II.</strong> No corresponde a la oferta oficial del primer periodo de 2027.</div>}
-      {!!period.modules.length && <nav className="view-switch" aria-label="Planificación académica"><button aria-pressed={view === 'planner'} onClick={() => setView('planner')}>Armador de horarios</button><button aria-pressed={view === 'semester'} onClick={() => setView('semester')}>Programación semestral</button></nav>}
+      {period.status === 'official' && <p className="source-note">Programación oficial I-2027. Las materias con datos por confirmar no se pueden añadir al horario.</p>}
+      {period.status === 'official' && !career?.groups.length && <div className="info-banner">El archivo oficial no incluye una planilla propia para esta carrera. No se han inventado materias ni horarios.</div>}
       {!period.modules.length ? <section className="pending"><h2>Programación pendiente</h2><p>Las materias y fechas del periodo aún no están disponibles.</p><button className="primary" onClick={() => changePeriod('2026-II')}>Explorar oferta de referencia</button></section> : view === 'semester' ? <SemesterProgramming modules={period.modules} groups={career?.groups ?? []} selected={selected} onOpenModule={openModule}/> : <>
         <div className="section-heading"><h2 ref={moduleHeading} tabIndex={-1}>Módulos del periodo</h2><span>{period.modules.length} módulos · selecciona uno</span></div>
-        <section className="modules" aria-label="Módulos académicos">{period.modules.map(m => <button key={m.id} type="button" aria-pressed={m.id === moduleId} className={`module ${m.id === moduleId ? 'active' : ''}`} onClick={() => {setModule(m.id); resetFilters();}}><strong>{m.name}</strong><span>Inicio: {date(m.start)}</span><small>{selected.filter(g => g.moduleId === m.id).length} elegidas</small></button>)}</section>
+        <section className="modules" aria-label="Módulos académicos">{period.modules.map(m => <button key={m.id} type="button" aria-pressed={m.id === moduleId} className={`module ${m.id === moduleId ? 'active' : ''}`} onClick={() => {setModule(m.id); resetFilters();}}><strong>{m.name}</strong><span>{date(m.start)} – {date(m.end)}</span><small>{selected.filter(g => groupInModule(g,m)).length} elegidas</small></button>)}</section>
         <div className="mobile-tabs" aria-label="Vista"><button aria-pressed={mobileTab === 'catalog'} className={mobileTab === 'catalog' ? 'active' : ''} onClick={() => setMobileTab('catalog')}>Materias</button><button aria-pressed={mobileTab === 'schedule'} className={mobileTab === 'schedule' ? 'active' : ''} onClick={() => setMobileTab('schedule')}>Mi horario ({ids.length})</button></div>
         {notice && <div role={notice.error ? 'alert' : 'status'} className={`notice ${notice.error ? 'notice-error' : ''}`}><span>{notice.text}</span><button aria-label="Cerrar aviso" onClick={() => setNotice(null)}>×</button></div>}
         <div className={`workspace tab-${mobileTab}`}>
@@ -112,6 +115,6 @@ export default function AcademicPlanner() {
       </>}
       <footer>Horario de planificación personal. No confirma inscripción ni disponibilidad de cupos.</footer>
     </main>
-    <section className="print-only"><h1>Horario académico</h1><p>{career?.name} · {period.name} · {periodLabel(period)}</p>{period.status === 'projected' && <p>Fechas provisionales, pendientes de confirmación oficial.</p>}{period.modules.filter(m => selected.some(g => g.moduleId === m.id)).map(m => <section className="print-module" key={m.id}><h2>{m.name} · Inicio {date(m.start)}</h2><Schedule groups={selected.filter(g => g.moduleId === m.id)} module={m}/></section>)}<p>Propuesta personal. No constituye inscripción oficial.</p></section>
+    <section className="print-only"><h1>Horario académico</h1><p>{career?.name} · {period.name} · {periodLabel(period)}</p>{period.status === 'projected' && <p>Fechas provisionales, pendientes de confirmación oficial.</p>}{period.modules.filter(m => selected.some(g => groupInModule(g,m))).map(m => <section className="print-module" key={m.id}><h2>{m.name} · Inicio {date(m.start)}</h2><Schedule groups={selected.filter(g => groupInModule(g,m))} module={m}/></section>)}<p>Propuesta personal. No constituye inscripción oficial.</p></section>
   </>;
 }
