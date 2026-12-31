@@ -1,10 +1,10 @@
 # Feature: programación semestral por meses
 
-**Estado:** primera propuesta funcional, pendiente de revisión del cliente. Rama `feature/programacion-semestral`.
+**Estado:** Funcionalidad aprobada por el cliente; actualización a programación oficial I-2027 y rediseño en la rama `feature/oferta-oficial-2027-redesign`.
 
 ## Interpretación del requerimiento
 
-El cliente solicitó una programación semestral por meses. Como todavía no se conoce el formato exacto esperado, la primera versión es una consulta cronológica de la oferta por carrera y periodo, no una planificación oficial nueva ni una modificación del modelo modular.
+El cliente solicitó una programación semestral por meses. La vista aprobada consiste en una consulta cronológica de la oferta por carrera y periodo, no una planificación oficial nueva ni una modificación del modelo modular.
 
 - La vista enumera los meses cubiertos por las fechas del periodo (enero–junio para I-2027).
 - Cada mes muestra los módulos vigentes con fechas completas de inicio y fin; los cruces de mes aparecen en ambos meses.

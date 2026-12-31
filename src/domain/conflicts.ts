@@ -4,7 +4,7 @@ const validDate = (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Numbe
 const validSession = (s: Session) => Number.isInteger(s.day)&&s.day>=0&&s.day<=6 && Number.isInteger(s.start)&&Number.isInteger(s.end)&&s.start>=0&&s.end<=1440&&s.start<s.end;
 export const validGroup = (g: Group) => g.verifiable && validDate(g.start) && validDate(g.end) && g.start<=g.end && g.sessions.length>0 && g.sessions.every(validSession);
 
-function occursOnDay(start: string,end: string,day: number) {
+export function occursOnDay(start: string,end: string,day: number) {
   const first=new Date(start+'T00:00:00Z');
   const delta=(day-(first.getUTCDay()+6)%7+7)%7;
   first.setUTCDate(first.getUTCDate()+delta);

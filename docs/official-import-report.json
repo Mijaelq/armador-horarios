@@ -1,0 +1,388 @@
+{
+  "codeDiscrepancies": [
+    {
+      "career": "Derecho",
+      "code": "DER501",
+      "names": [
+        "DERECHO PENAL II",
+        "DERECHO LABORAL"
+      ]
+    },
+    {
+      "career": "Derecho",
+      "code": "DER502",
+      "names": [
+        "DERECHO CIVIL IV",
+        "DERECHO DE LAS ENTIDADES FINANCIERAS Y COOPERATIVAS"
+      ]
+    },
+    {
+      "career": "Derecho",
+      "code": "DER503",
+      "names": [
+        "DERECHO LABORAL",
+        "DERECHO PENAL II"
+      ]
+    },
+    {
+      "career": "Derecho",
+      "code": "DER505",
+      "names": [
+        "DERECHO ADMINISTRATIVO II",
+        "DERECHO INTERNACIONAL PÚBLICO",
+        "DERECHO INTERNACIONAL PRIVADO"
+      ]
+    },
+    {
+      "career": "Derecho",
+      "code": "DER504",
+      "names": [
+        "DERECHO DE LAS ENTIDADES FINANCIERAS Y COOPERATIVAS",
+        "DERECHO CIVIL IV"
+      ]
+    },
+    {
+      "career": "Derecho",
+      "code": "TFG700",
+      "names": [
+        "DERECHO A LA SEGURIDAD SOCIAL",
+        "TALLER DE GRADO I BIMESTRAL"
+      ]
+    },
+    {
+      "career": "Complementario Electromecánica",
+      "code": "TFG800",
+      "names": [
+        "MÁQUINAS DE ELEVACIÓN Y TRANSPORTE",
+        "TALLER DE GRADO - PROYECTO TERMINAL II"
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "career": "Ingeniería Electromecánica",
+      "previousOptions": 112,
+      "officialOptions": 108,
+      "sameNameShiftAndWeeklySessions": 63
+    },
+    {
+      "career": "Derecho",
+      "previousOptions": 80,
+      "officialOptions": 90,
+      "sameNameShiftAndWeeklySessions": 14
+    },
+    {
+      "career": "Arquitectura",
+      "previousOptions": 99,
+      "officialOptions": 60,
+      "sameNameShiftAndWeeklySessions": 9
+    },
+    {
+      "career": "Ingeniería en Sistemas",
+      "previousOptions": 80,
+      "officialOptions": 84,
+      "sameNameShiftAndWeeklySessions": 27
+    },
+    {
+      "career": "Ingeniería en Telecomunicaciones",
+      "previousOptions": 14,
+      "officialOptions": 6,
+      "sameNameShiftAndWeeklySessions": 0
+    },
+    {
+      "career": "Ingeniería Ambiental",
+      "previousOptions": 19,
+      "officialOptions": 18,
+      "sameNameShiftAndWeeklySessions": 3
+    },
+    {
+      "career": "Complementario Electromecánica",
+      "previousOptions": 26,
+      "officialOptions": 32,
+      "sameNameShiftAndWeeklySessions": 0
+    },
+    {
+      "career": "Ingeniería Comercial",
+      "previousOptions": 62,
+      "officialOptions": 66,
+      "sameNameShiftAndWeeklySessions": 3
+    },
+    {
+      "career": "Ingeniería Financiera",
+      "previousOptions": 39,
+      "officialOptions": 12,
+      "sameNameShiftAndWeeklySessions": 1
+    },
+    {
+      "career": "Matemáticas",
+      "previousOptions": 41,
+      "officialOptions": 53,
+      "sameNameShiftAndWeeklySessions": 17
+    },
+    {
+      "career": "Administración de Empresas",
+      "previousOptions": 38,
+      "officialOptions": 12,
+      "sameNameShiftAndWeeklySessions": 1
+    },
+    {
+      "career": "Técnico Superior en Administración y Negocios",
+      "previousOptions": 7,
+      "officialOptions": 0,
+      "sameNameShiftAndWeeklySessions": 0
+    },
+    {
+      "career": "Técnico Superior en Software",
+      "previousOptions": 2,
+      "officialOptions": 0,
+      "sameNameShiftAndWeeklySessions": 0
+    }
+  ],
+  "sourceRows": 640,
+  "centralRows": 91,
+  "detailRows": 549,
+  "centralAdded": 0,
+  "officialOptions": 541,
+  "careers": [
+    {
+      "career": "Ingeniería Electromecánica",
+      "reference": 112,
+      "official": 108,
+      "verifiable": 99
+    },
+    {
+      "career": "Derecho",
+      "reference": 80,
+      "official": 90,
+      "verifiable": 86
+    },
+    {
+      "career": "Arquitectura",
+      "reference": 99,
+      "official": 60,
+      "verifiable": 60
+    },
+    {
+      "career": "Ingeniería en Sistemas",
+      "reference": 80,
+      "official": 84,
+      "verifiable": 79
+    },
+    {
+      "career": "Ingeniería en Telecomunicaciones",
+      "reference": 14,
+      "official": 6,
+      "verifiable": 6
+    },
+    {
+      "career": "Ingeniería Ambiental",
+      "reference": 19,
+      "official": 18,
+      "verifiable": 17
+    },
+    {
+      "career": "Complementario Electromecánica",
+      "reference": 26,
+      "official": 32,
+      "verifiable": 32
+    },
+    {
+      "career": "Ingeniería Comercial",
+      "reference": 62,
+      "official": 66,
+      "verifiable": 66
+    },
+    {
+      "career": "Ingeniería Financiera",
+      "reference": 39,
+      "official": 12,
+      "verifiable": 12
+    },
+    {
+      "career": "Matemáticas",
+      "reference": 41,
+      "official": 53,
+      "verifiable": 53
+    },
+    {
+      "career": "Administración de Empresas",
+      "reference": 38,
+      "official": 12,
+      "verifiable": 12
+    },
+    {
+      "career": "Técnico Superior en Administración y Negocios",
+      "reference": 7,
+      "official": 0,
+      "verifiable": 0
+    },
+    {
+      "career": "Técnico Superior en Software",
+      "reference": 2,
+      "official": 0,
+      "verifiable": 0
+    }
+  ],
+  "issues": [
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-800",
+      "lines": [
+        2211,
+        2231
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-800",
+      "lines": [
+        2212
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-800",
+      "lines": [
+        2232
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-700",
+      "lines": [
+        2249
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-700",
+      "lines": [
+        2250
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-800",
+      "lines": [
+        2251
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-800",
+      "lines": [
+        2252
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-700",
+      "lines": [
+        2268
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería Electromecánica",
+      "code": "TFG-700",
+      "lines": [
+        2269
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Derecho",
+      "code": "DER-704",
+      "month": "ENERO",
+      "lines": [
+        1158
+      ],
+      "reason": "Horario sin frecuencia verificable"
+    },
+    {
+      "career": "Derecho",
+      "code": "TFG-800",
+      "month": "ABRIL",
+      "lines": [
+        1204
+      ],
+      "reason": "Fechas del archivo: 05/04/2026 – 02/05/2027; confirmar"
+    },
+    {
+      "career": "Derecho",
+      "code": "Sin código",
+      "month": "MAYO",
+      "lines": [
+        1218
+      ],
+      "reason": "Fechas del archivo: 01/05/2027 – 6/26/26; confirmar; Código no informado"
+    },
+    {
+      "career": "Derecho",
+      "code": "TFG-700",
+      "month": "JUNIO",
+      "lines": [
+        1235
+      ],
+      "reason": "Fechas del archivo: 01/05/2027 – 6/26/26; confirmar"
+    },
+    {
+      "career": "Ingeniería en Sistemas",
+      "code": "PRA-800",
+      "month": "FEBRERO",
+      "lines": [
+        3417
+      ],
+      "reason": "Horario sin frecuencia verificable"
+    },
+    {
+      "career": "Ingeniería en Sistemas",
+      "code": "TFG-800",
+      "lines": [
+        3432
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería en Sistemas",
+      "code": "TFG-800",
+      "lines": [
+        3448,
+        3472
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería en Sistemas",
+      "code": "TFG-700",
+      "lines": [
+        3465
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería en Sistemas",
+      "code": "TFG-700",
+      "lines": [
+        3485
+      ],
+      "reason": "Registros solapados de varios módulos; no se asume una variante."
+    },
+    {
+      "career": "Ingeniería Ambiental",
+      "code": "PRA-800",
+      "month": "FEBRERO",
+      "lines": [
+        3503
+      ],
+      "reason": "Horario sin frecuencia verificable"
+    }
+  ]
+}
